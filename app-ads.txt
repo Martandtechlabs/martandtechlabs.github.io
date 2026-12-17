@@ -1,0 +1,4 @@
+# app-ads.txt for Gujarat Satbara & 8A (Martand Tech Labs' AdMob account).
+# Publish this file at the root of the website listed as the developer website on
+# Martand Tech Labs' Play listing, e.g. https://<her-site>/app-ads.txt.
+google.com, pub-3266339822796992, DIRECT, f08c47fec0942fa0
