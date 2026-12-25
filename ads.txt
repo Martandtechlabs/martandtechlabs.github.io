@@ -1,0 +1,2 @@
+# ads.txt - Martand Tech Labs (AdMob). Common for all Martand Tech Labs apps.
+google.com, pub-3266339822796992, DIRECT, f08c47fec0942fa0
